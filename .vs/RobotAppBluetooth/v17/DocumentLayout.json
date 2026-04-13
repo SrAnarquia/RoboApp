@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\korpu\\OneDrive\\Escritorio\\C# Course\\RobotAppBluetooth\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CF3870-4CF1-4DFF-9E9E-C4198A9C5EB8}|RobotAppBluetooth.csproj|c:\\users\\korpu\\onedrive\\escritorio\\c# course\\robotappbluetooth\\dashboardpopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CF3870-4CF1-4DFF-9E9E-C4198A9C5EB8}|RobotAppBluetooth.csproj|solutionrelative:dashboardpopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CF3870-4CF1-4DFF-9E9E-C4198A9C5EB8}|RobotAppBluetooth.csproj|c:\\users\\korpu\\onedrive\\escritorio\\c# course\\robotappbluetooth\\dashboardpopup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7CF3870-4CF1-4DFF-9E9E-C4198A9C5EB8}|RobotAppBluetooth.csproj|solutionrelative:dashboardpopup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CF3870-4CF1-4DFF-9E9E-C4198A9C5EB8}|RobotAppBluetooth.csproj|c:\\users\\korpu\\onedrive\\escritorio\\c# course\\robotappbluetooth\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7CF3870-4CF1-4DFF-9E9E-C4198A9C5EB8}|RobotAppBluetooth.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CF3870-4CF1-4DFF-9E9E-C4198A9C5EB8}|RobotAppBluetooth.csproj|c:\\users\\korpu\\onedrive\\escritorio\\c# course\\robotappbluetooth\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C7CF3870-4CF1-4DFF-9E9E-C4198A9C5EB8}|RobotAppBluetooth.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardPopup.xaml",
+              "DocumentMoniker": "C:\\Users\\korpu\\OneDrive\\Escritorio\\C# Course\\RobotAppBluetooth\\DashboardPopup.xaml",
+              "RelativeDocumentMoniker": "DashboardPopup.xaml",
+              "ToolTip": "C:\\Users\\korpu\\OneDrive\\Escritorio\\C# Course\\RobotAppBluetooth\\DashboardPopup.xaml",
+              "RelativeToolTip": "DashboardPopup.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-13T08:44:18.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\korpu\\OneDrive\\Escritorio\\C# Course\\RobotAppBluetooth\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\korpu\\OneDrive\\Escritorio\\C# Course\\RobotAppBluetooth\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAEIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:13:55.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\korpu\\OneDrive\\Escritorio\\C# Course\\RobotAppBluetooth\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Users\\korpu\\OneDrive\\Escritorio\\C# Course\\RobotAppBluetooth\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAAFQAAAAAnJmZmZkVwFkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-13T04:15:48.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardPopup.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\korpu\\OneDrive\\Escritorio\\C# Course\\RobotAppBluetooth\\DashboardPopup.xaml.cs",
+              "RelativeDocumentMoniker": "DashboardPopup.xaml.cs",
+              "ToolTip": "C:\\Users\\korpu\\OneDrive\\Escritorio\\C# Course\\RobotAppBluetooth\\DashboardPopup.xaml.cs",
+              "RelativeToolTip": "DashboardPopup.xaml.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAgwGYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T08:43:03.143Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
